@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ruptun Game - Imagens Corrigidas</title>
+    <link rel="stylesheet" href="Ruptun.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <div class="ui-top">
+            <div class="hp-container"><div id="hp-bar"></div></div>
+            <div id="gem-count">💎: 0 / 4</div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+
+        <div class="controls">
+            <button id="btn-left" class="btn-circle">⬅️</button>
+            <button id="btn-right" class="btn-circle">➡️</button>
+            <button id="btn-jump" class="btn-circle">🏃</button>
+            <button id="btn-attack" class="btn-circle">⚔️</button>
+        </div>
+    </div>
+
+    <div style="display:none;">
+        <img id="img-player" src="https://i.ibb.co/NdHHvjg4/images-removebg-preview-1.webp"> 
+        <img id="img-enemy" src="https://i.ibb.co/WvJ3pbJ2/IMG-20260313-193121-963-removebg-preview.webp">
+        <img id="img-gem" src="https://i.ibb.co/cc81D497/images-removebg-preview.webp">
+        <img id="img-door" src="COLOQUE_LINK_AQUI">
+    </div>
+
+    <script src="Ruptun.js"></script>
+</body>
+</html>

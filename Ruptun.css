@@ -1,0 +1,24 @@
+* { box-sizing: border-box; touch-action: manipulation; }
+body { margin: 0; background: #000; overflow: hidden; font-family: sans-serif; }
+
+#game-container { position: relative; width: 100vw; height: 100vh; display: flex; flex-direction: column; }
+canvas { background: #111; width: 100%; flex-grow: 1; display: block; }
+
+.ui-top {
+    position: absolute; top: 10px; width: 100%;
+    display: flex; flex-direction: column; align-items: center; z-index: 10;
+}
+
+.hp-container { width: 70%; height: 15px; background: rgba(0,0,255,0.5); border: 2px solid #fff; }
+#hp-bar { width: 100%; height: 100%; background: red; }
+#gem-count { color: #fff; font-weight: bold; font-size: 18px; margin-top: 5px; }
+
+.controls { 
+    display: flex; justify-content: space-around; align-items: center;
+    padding: 10px; background: #222; height: 100px; 
+}
+
+.btn-circle { 
+    width: 65px; height: 65px; font-size: 25px; background: #fff; 
+    border-radius: 50%; border: 3px solid #555; 
+}
